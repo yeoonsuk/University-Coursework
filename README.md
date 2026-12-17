@@ -14,9 +14,13 @@
 
 | 과목 | 주요 학습 및 실습 내용 |
 | --- | --- |
-| [Database](./Database) | SQL 실습, ERD, 관계형 데이터베이스 설계 |
-| [Artificial Intelligence](./Artificial-Intelligence) | 탐색 알고리즘, Minimax, Alpha-Beta Pruning |
-| [Data Science](./Data-Science) | 데이터 분석 및 머신러닝 알고리즘 |
+| [Database System](./Database%20System/) | SQL 실습, ERD, 관계형 데이터베이스 설계 |
+| [Machine Learning](./기계학습/) | 데이터 분석 및 머신러닝 알고리즘 |
+| [Deep Learning](./딥러닝/) | 인공신경망 및 딥러닝 모델 학습 |
+| [Mobile Programming](./모바일%20프로그래밍/) | Kotlin 및 Android Studio 기반 앱 개발 |
+| [Web Framework](./웹프레임워크/) | Spring Framework, MVC 패턴 및 웹 개발 |
+| [Artificial Intelligence](./인공지능/) | 탐색 알고리즘, Minimax, Alpha-Beta Pruning |
+| [Computer Vision](./컴퓨터비전/) | 이미지 처리 및 컴퓨터비전 알고리즘 |
 
 ## 🛠️ Tech Stacks
 
